@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Olayinka Vaughan&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 18, Total Commits  (last year) : 6144, Total PRs: 270, Total Issues: 59, Contributed to (last year): 30</desc>
+        <desc id="descId">Total Stars Earned: 18, Total Commits  (last year) : 6147, Total PRs: 270, Total Issues: 59, Contributed to (last year): 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 77.87098075104267;
+        stroke-dashoffset: 77.87098073716948;
       }
     }
   
